@@ -115,19 +115,9 @@
     .main-heading { margin: 0; font-size: clamp(2.2rem, 5vw, 3.6rem); }
     #iwe6lj { display: block; margin-top: 8px; font-size: 0.62em; }
     .divider { border-top: 1px solid var(--edge); margin: 20px 0; }
-    .summary-stats {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-      overflow: hidden;
-      margin-bottom: 18px;
-    }
-    .stat-card { padding: 12px; border: 1px solid var(--edge); border-radius: 8px; background: var(--page); }
-    .stat-card p { margin: 0; }
-    .stat-label { color: var(--secondary); font-weight: bold; }
     #ixu09, #inednj, #i9xiw { margin: 0 0 14px; }
     .about-actions { margin-top: 20px; }
-    #itvyo, #ifull, #irsmp, #i2e4c, #i10yy > p:empty, #i8e0h br, #i329f { display: none; }
+    #itvyo, #ifull, #irsmp, #i2e4c, #i10yy > p:empty, #i329f { display: none; }
 
     .section-header { margin-bottom: 16px; }
     .section-title { margin: 0; font-size: clamp(1.65rem, 3vw, 2.25rem); }
@@ -197,10 +187,6 @@
       .about-card { display: flex; flex-direction: column; gap: 20px; }
       .profile-photo-panel { order: 1; float: none; width: min(100%, 320px); margin: 0 auto; }
     }
-
-    @media (max-width: 420px) {
-      .summary-stats { grid-template-columns: minmax(0, 1fr); }
-    }
   </style>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali&amp;display=swap">
   </head>
@@ -232,17 +218,6 @@
                   <p id="itvyo" class="section-eyebrow title-sans"><br id="i520g1"></p>
                   <h1 id="id25v" class="gjs-t-h1 main-heading title-sans"><span id="imwppg">Soham Chanda</span><span id="iwe6lj">সোহম চন্দ</span></h1>
                   <div id="ideip" class="divider"></div>
-                </div>
-                <div id="ina1u" class="summary-stats">
-                  <div id="iwi9c" class="soft-ring stat-card">
-                    <p id="iahhs" class="stat-label title-sans">Field</p>
-                    <p id="i8e0h" class="stat-value title-sans">Symplectic and Contact Topology
-                      <br id="ipy809"><br id="is434p"></p>
-                  </div>
-                  <div id="intr5" class="soft-ring stat-card">
-                    <p id="ifu4l" class="stat-label title-sans">Institution</p>
-                    <p id="itqjj" class="stat-value title-sans">University of Southern California </p>
-                  </div>
                 </div>
                 <div id="i10yy" class="bio-text">
                   <p id="ixu09">I am a Herbert and Ruth Busemann Assistant Professor (postdoc) at the University of Southern California from 2024-2027.</p>
@@ -660,4 +635,3 @@
   </script>
   </body>
 </html>
-
