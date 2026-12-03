@@ -2,388 +2,662 @@
 <html lang="en">
   <head>
     <title>Academic Profile</title>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <meta name="robots" content="index,follow"/>
-  <meta name="generator" content="GrapesJS Studio"/>
-   
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-95N3BKEJCM"></script>
-<script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index,follow">
+    <meta name="generator" content="GrapesJS Studio">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-95N3BKEJCM"></script>
+    <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 
   gtag('config', 'G-95N3BKEJCM');
 </script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-95N3BKEJCM"></script>
-<script>
-      window.dataLayer = window.dataLayer || [];
+    <style>
+    :root {
+      color-scheme: light;
+      --page: #f3f3f3;
+      --paper: #fff;
+      --surface: #ededed;
+      --edge: #d6d6d6;
+      --text: #333;
+      --secondary: #5b5b5b;
+      --hover: #8e482d;
+      --serif: Georgia, "Noto Serif Bengali", "Times New Roman", serif;
+    }
 
-      function gtag() {
-        dataLayer.push(arguments);
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--text);
+      font: 1.0625rem / 1.65 var(--serif);
+    }
+
+    button { font: inherit; }
+    a { color: inherit; text-underline-offset: 0.18em; }
+    a:hover { color: var(--secondary); }
+    :focus-visible { outline: 2px solid var(--secondary); outline-offset: 3px; }
+    h1, h2, h3 { line-height: 1.22; }
+    img { max-width: 100%; filter: grayscale(1); }
+
+    .floating-header {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      padding: 12px 24px;
+      background: var(--page);
+    }
+    .navigation-bar, .main-content { width: min(1120px, 100%); margin-inline: auto; }
+    .navigation-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px 20px;
+      padding: 8px 14px;
+    }
+    .brand-link { padding: 4px 7px; font-weight: bold; }
+    .section-navigation, .research-card-meta, .research-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .brand-link, .navigation-link, .primary-button,
+    .keyword-tag, .research-action-link {
+      display: inline-block;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+    .navigation-link { padding: 4px 8px; }
+    .nav-active { background: var(--surface); }
+    .primary-button, .keyword-tag, .research-action-link {
+      padding: 5px 11px;
+      border: 1px solid var(--edge);
+      background: var(--surface);
+    }
+    .primary-button { padding: 8px 16px; font-weight: bold; }
+
+    @media (width > 720px) and (hover: hover) and (pointer: fine) {
+      .brand-link:hover, .navigation-link:hover, .primary-button:hover,
+      .keyword-tag:hover, .research-action-link:hover,
+      .paper-title:hover, .video-thumbnail:hover .video-play {
+        border-color: var(--hover);
+        background: var(--hover);
+        color: var(--paper);
       }
-      gtag('js', new Date());
+    }
 
-      gtag('config', 'G-95N3BKEJCM');
-    </script>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Noto+Sans+Bengali:wght@400;500;600;700&amp;display=swap" rel="stylesheet" id="im5ge"/>
-  <link rel="stylesheet" href="./style.css">
+    .main-content { padding: 16px 24px 64px; }
+    .section-anchor { margin-block-start: 58px; scroll-margin-top: 120px; }
+    #about { margin-block-start: 0; }
+    .card-glow {
+      border: 1px solid var(--edge);
+      border-radius: 14px;
+      background: var(--paper);
+      box-shadow: 0 2px 8px rgb(0 0 0 / 4%);
+    }
 
-  <style>
-    #research .research-card { position: relative; }
-    #research .publication-tile-link { position: absolute; inset: 0; z-index: 1; }
-    #research .research-card a:not(.publication-tile-link) { position: relative; z-index: 2; }
-
-    /* Consistent spacing, with text flowing beneath the portrait. */
-    #about #iml4g { display: flow-root; padding: 0; background: #fff; }
-    #about #i0oua {
+    .about-card { display: flow-root; padding: clamp(20px, 4vw, 40px); }
+    .profile-photo-panel {
       float: right;
       width: 34%;
       max-width: 380px;
-      height: auto;
-      min-height: 0;
-      margin: 40px 40px 24px 32px;
-      padding: 0;
-      display: block;
+      margin: 0 0 20px 30px;
       overflow: hidden;
-      background: #fff;
-      border: 0;
-      border-radius: 20px;
+      border-radius: 12px;
     }
-    #about #i0z8l {
-      display: block;
-      width: 100%;
-      height: auto;
-      transform: scale(1.22);
-      transform-origin: 50% 35%;
-    }
-    #about #if7in {
-      display: block;
-      width: auto;
-      max-width: none;
-      padding: 40px;
-      overflow: visible;
-      background: #fff;
-    }
-    #about #i4sdf, #about #i10yy {
-      display: block;
-      width: auto;
-      max-width: none;
-      overflow: visible;
-    }
-    #about #in59h { display: block; overflow: hidden; margin: 0 0 24px; }
-    #about #itvyo, #about #ifull, #about #irsmp,
-    #about #i2e4c, #about #i10yy > p:empty,
-    #about #i8e0h br { display: none; }
-    #about #id25v { margin: 0; line-height: 1.15; }
-    #about #iwe6lj { display: block; margin-top: 8px; }
-    #about #ideip { margin: 20px 0 0; }
-    #about #ina1u {
+    .profile-photo { display: block; width: 100%; transform: scale(1.22); transform-origin: 50% 35%; }
+    .main-heading { margin: 0; font-size: clamp(2.2rem, 5vw, 3.6rem); }
+    #iwe6lj { display: block; margin-top: 8px; font-size: 0.62em; }
+    .divider { border-top: 1px solid var(--edge); margin: 20px 0; }
+    .summary-stats {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
-      margin: 0 0 24px;
+      gap: 12px;
+      overflow: hidden;
+      margin-bottom: 18px;
     }
-    #about #ina1u .stat-card { padding: 16px; min-height: 0; }
-    #about #ina1u .stat-label { margin: 0 0 8px; line-height: 1.3; }
-    #about #ina1u .stat-value { margin: 0; line-height: 1.5; }
-    #about #i10yy { margin: 0; line-height: 1.7; }
-    #about #ixu09, #about #inednj, #about #i9xiw { margin: 0 0 16px; }
-    #about #i10yy .announcement-wrap { margin: 24px 0 16px; }
-    #about #i10yy .announcement-bubble {
-      max-width: 100%;
-      box-sizing: border-box;
-      white-space: normal;
-      line-height: 1.5;
+    .stat-card { padding: 12px; border: 1px solid var(--edge); border-radius: 8px; background: var(--page); }
+    .stat-card p { margin: 0; }
+    .stat-label { color: var(--secondary); font-weight: bold; }
+    #ixu09, #inednj, #i9xiw { margin: 0 0 14px; }
+    .about-actions { margin-top: 20px; }
+    #itvyo, #ifull, #irsmp, #i2e4c, #i10yy > p:empty, #i8e0h br, #i329f { display: none; }
+
+    .section-header { margin-bottom: 16px; }
+    .section-title { margin: 0; font-size: clamp(1.65rem, 3vw, 2.25rem); }
+    .section-eyebrow { margin: 0 0 4px; color: var(--secondary); font-size: 0.88rem; }
+    .section-description { margin: 6px 0 0; color: var(--secondary); }
+    .research-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
     }
-    #about #ihchb { margin: 0; line-height: 1.6; }
-    #about #iidy3 { margin: 24px 0 0; padding: 0; }
-    @media (max-width: 760px) {
-      #about #i0oua {
-        float: none;
-        width: calc(100% - 48px);
-        max-width: 320px;
-        margin: 24px auto 0;
-      }
-      #about #if7in { padding: 24px; }
+    #research .research-grid, .notes-grid { grid-template-columns: minmax(0, 1fr); }
+    .research-card, .plain-section-box { padding: clamp(16px, 3vw, 24px); }
+    .research-title { margin: 0; font-size: 1.25rem; }
+    .research-labels, .research-teaser { color: var(--secondary); }
+    .research-labels { margin-bottom: 6px; font-size: 0.9rem; }
+    .research-teaser { margin: 8px 0 0; }
+    .research-card-meta { margin-top: 10px; }
+    .research-card-meta a { font-size: 0.92rem; }
+    .plain-text-block ul { margin: 0; padding-inline-start: 1.25em; }
+    .plain-text-block li + li { margin-top: 5px; }
+
+    .paper-title {
+      padding: 2px 5px;
+      margin-inline-start: -5px;
+      border: 0;
+      border-radius: 5px;
+      background: transparent;
+      color: inherit;
+      text-align: left;
+      font: inherit;
+      cursor: pointer;
     }
-    @media (max-width: 480px) {
-      #about #ina1u { grid-template-columns: 1fr; gap: 12px; }
-    }
-    #videos .video-thumbnail {
+    .paper-collaborators { margin: 5px 0 0; color: var(--secondary); }
+    .paper-description { margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--edge); }
+    .paper-description .research-labels { margin: 6px 0 0; }
+
+    .video-thumbnail {
       display: block;
       position: relative;
       overflow: hidden;
-      border-radius: 14px;
-      margin-bottom: 20px;
+      border-radius: 9px;
+      margin-bottom: 14px;
       aspect-ratio: 16 / 9;
-      background: #162c40;
+      background: var(--surface);
     }
-    #videos .video-thumbnail img { display: block; width: 100%; height: 100%; object-fit: cover; }
-    #videos .video-play {
+    .video-thumbnail img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .video-play {
       position: absolute;
-      top: 50%; left: 50%;
+      top: 50%;
+      left: 50%;
       transform: translate(-50%, -50%);
-      display: grid; place-items: center;
-      width: 64px; height: 44px;
-      border-radius: 12px;
-      background: #c00; color: #fff;
-      font-size: 24px; line-height: 1;
-      box-shadow: 0 2px 12px #0004;
+      display: grid;
+      place-items: center;
+      width: 60px;
+      height: 42px;
+      border-radius: 8px;
+      background: var(--text);
+      color: var(--paper);
       pointer-events: none;
     }
-    #videos .video-thumbnail:hover .video-play { background: #f00; }
-    #videos .video-thumbnail:focus-visible { outline: 3px solid #427fbd; outline-offset: 4px; }
-    #videos, #teaching { margin-top: 64px; }
-    @media (max-width: 640px) { #videos, #teaching { margin-top: 40px; } }
+
+    @media (max-width: 720px) {
+      .floating-header { position: static; padding: 10px 14px; }
+      .main-content { padding: 8px 14px 42px; }
+      .section-anchor { margin-block-start: 40px; scroll-margin-top: 12px; }
+      .research-grid { grid-template-columns: minmax(0, 1fr); }
+      .about-card { display: flex; flex-direction: column; gap: 20px; }
+      .profile-photo-panel { order: 1; float: none; width: min(100%, 320px); margin: 0 auto; }
+    }
+
+    @media (max-width: 420px) {
+      .summary-stats { grid-template-columns: minmax(0, 1fr); }
+    }
   </style>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali&amp;display=swap">
   </head>
-  <body class="gjs-t-body page-body"><div class="page-background"><header class="floating-header"><div class="glass card-glow navigation-bar"><a href="#about" class="brand-link"><span id="i5423">SohAm ChanDA</span></a><nav class="section-navigation"><a href="#about" class="nav-link gjs-t-link navigation-link">About Me</a><a href="#research" id="iswaq" class="nav-link gjs-t-link navigation-link">Research</a><a href="#notes" class="nav-link gjs-t-link navigation-link">Notes</a><a href="#videos" class="nav-link gjs-t-link navigation-link">Videos</a><a href="#teaching" class="nav-link gjs-t-link navigation-link">Teaching</a><a href="#seminars" id="i8qnk" class="nav-link gjs-t-link navigation-link">Seminars</a><a href="#travel" class="nav-link gjs-t-link navigation-link">Travel</a></nav></div></header><main id="i9qu6" class="main-content"><section id="about" class="section-anchor about-section"><div id="iml4g" class="card-glow about-card about-card-reversed"><div id="i0oua" class="profile-photo-panel photo-panel-right"><img src="images/page_photo.jpeg" alt="Academic profile portrait" id="i0z8l" __nc="" class="profile-photo"/></div><div id="if7in" class="about-content"><div id="i4sdf" class="about-intro-block"><div id="in59h" class="about-heading-group"><p id="itvyo" class="section-eyebrow title-sans"><br id="i520g1"/></p><h1 id="id25v" class="gjs-t-h1 main-heading title-sans"><span id="imwppg">Soham Chanda</span><span id="iwe6lj">সোহম চন্দ</span></h1><div id="ideip" class="divider"></div></div><div id="ina1u" class="summary-stats"><div id="iwi9c" class="soft-ring stat-card"><p id="iahhs" class="stat-label title-sans">Field</p><p id="i8e0h" class="stat-value title-sans">Symplectic and Contact Topology
-                      <br id="ipy809"/><br id="is434p"/></p></div><div id="intr5" class="soft-ring stat-card"><p id="ifu4l" class="stat-label title-sans">Institution</p><p id="itqjj" class="stat-value title-sans">University of Southern California </p></div></div><div id="i10yy" class="bio-text"><p id="ixu09">I am a Herbert and Ruth Busemann Assistant Professor (postdoc) at the University of Southern California from 2024-2027.</p><div id="inednj">I obtained my PhD from <a id="is8y32" href="https://www.math.rutgers.edu/"><u id="i0p01">Rutgers</u></a> under the guidance of <a id="ite57z" href="http://sites.math.rutgers.edu/~ctw/"><u id="irguvb">Chris Woodward</u></a>.</div><div id="ifull"><br id="i8evh"/></div><div id="i9xiw">My CV can be found <a href="https://drive.google.com/file/d/189NaNOTL1Q3sZfrSN73_DrzI1x1N9Kcg/view?usp=sharing" target="" id="ikqml" class="gjs-t-link"><u id="ib8ss4">here</u></a>. </div><div id="irsmp"><br id="i9i7a"/></div><div class="announcement-wrap"><a href="https://drive.google.com/file/d/1oQ8Euo9LsrP7_AkRr4Fvy_4_9fw2CvPK/view?usp=sharing" class="announcement-bubble gjs-t-link">
-                        <!-- <span class="announcement-dot"></span><span>New! Note on cylindrical contact homology</span></a></div><div class="announcement-wrap"><a href="https://drive.google.com/file/d/1p4Fffm8hB8m6QmsCvo8qZq1desN_6o35/view?usp=share_link" class="announcement-bubble gjs-t-link"><span class="announcement-dot"></span> -->
-                          <span>New! Notes for minicourse on Global Kuranishi Charts</span></a></div><div id="ihchb"><b id="ibafl">I will be on the academic job market this Fall, looking for positions starting in Fall 2027.</b></div><p></p><p id="i2e4c"><br id="iba1p"/></p></div></div><div id="iidy3" class="about-actions"><a href="#research" id="is5xp" class="gjs-t-button primary-button"><span id="ih2sa">View research</span></a></div></div></div></section><section id="research" class="section-anchor research-section"><div id="iszuk" class="section-header"><div id="ijxy9" class="section-title-group"><p id="igtsj" class="section-eyebrow title-sans">Research</p><h2 id="i29gg" class="gjs-t-h2 section-title title-sans">Preprints and publications</h2><p id="i329f" class="section-description"><br/></p></div></div><div id="iluap" class="research-grid">
-<div class="research-card card-glow group">
-  <a href="https://arxiv.org/abs/2611.10108" target="_blank" rel="noopener noreferrer" class="publication-tile-link" tabindex="-1" aria-hidden="true"></a>
-  <div class="research-card-static">
-    <div class="research-card-head">
-      <div class="research-card-body">
-        <div class="research-labels"><span class="research-label title-sans">Preprint</span><span class="research-label title-sans">Appendix</span></div>
-        <h3 class="research-title title-sans">Appendix to Lagrangian tori in the 3d Quadric and mirror symmetry</h3>
-        <p class="research-teaser">In this appendix with <b>Joé Brendel</b> and <b>Andrea Piccirilli</b>, we construct the Chekanov Oakley–Usher torus using a double solid torus mutation and compute its disk potential using wall-crossing results.</p>
-      </div>
-    </div>
-    <div class="research-card-meta"><a href="https://arxiv.org/abs/2611.10108" target="_blank" rel="noopener noreferrer" class="keyword-tag title-sans gjs-t-link">arXiv: 2611.10108</a></div>
-  </div>
-</div>
-
-<div class="research-card card-glow group"><a href="https://arxiv.org/abs/2610.11189" target="_blank" rel="noopener noreferrer" class="publication-tile-link" tabindex="-1" aria-hidden="true"></a>
-  <div class="research-card-static">
-    <div class="research-card-head">
-      <div class="research-card-body">
-        <div class="research-labels">
-          <span class="research-label title-sans">Preprint</span>
+  <body class="gjs-t-body page-body">
+    <div class="page-background">
+      <header class="floating-header">
+        <div class="glass card-glow navigation-bar">
+          <a href="#about" class="brand-link"><span id="i5423">SohAm ChanDA</span></a>
+          <nav class="section-navigation">
+            <a href="#about" class="nav-link gjs-t-link navigation-link">About Me</a>
+            <a href="#research" id="iswaq" class="nav-link gjs-t-link navigation-link">Research</a>
+            <a href="#notes" class="nav-link gjs-t-link navigation-link">Notes</a>
+            <a href="#videos" class="nav-link gjs-t-link navigation-link">Videos</a>
+            <a href="#teaching" class="nav-link gjs-t-link navigation-link">Teaching</a>
+            <a href="#seminars" id="i8qnk" class="nav-link gjs-t-link navigation-link">Seminars</a>
+            <a href="#travel" class="nav-link gjs-t-link navigation-link">Travel</a>
+          </nav>
         </div>
-
-        <h3 class="research-title title-sans">
-          Classical cylindrical contact homology is not invariant over ℤ
-        </h3>
-
-        <p class="research-teaser">
-          This paper shows that classical cylindrical contact homology over
-          integers, decomposed by free homotopy class, can change with the
-          hypertight contact form.
-        </p>
-      </div>
-    </div>
-
-    
-
-    <div class="research-card-meta">
-      <a
-        href="https://arxiv.org/abs/2610.11189"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="keyword-tag title-sans gjs-t-link"
-      >
-        arXiv: 2610.11189
-      </a>
-    </div>
-  </div>
-</div>
-<div id="il9nw" class="research-card card-glow group"><a href="https://arxiv.org/abs/2511.01821" target="_blank" rel="noopener noreferrer" class="publication-tile-link" tabindex="-1" aria-hidden="true"></a><div id="if2q5c" class="research-card-static"><div id="ig5bei" class="research-card-head"><div id="im68zz" class="research-card-body"><div id="ihs05b" class="research-labels"><span id="ian28y" class="research-label title-sans">Preprint</span><span id="ipf2az" class="research-label title-sans">Submitted</span></div><h3 id="iph0y2" class="research-title title-sans">A contact homotopy type</h3><p id="ihg814" class="research-teaser">In this joint project with<b id="iprwzk"> Amanda Hirschi,</b> we construct global Kuranishi charts for genus zero SFT curves and use them to construct a contact flow category.</p><div id="id2fzw"><br id="icw5fh"/>
-                          <br id="ie42un"/></div><p id="ixahwu"></p></div>
-                        </div><div id="i59jwl" class="research-card-meta"><a href="https://arxiv.org/abs/2511.01821" target="_blank" rel="noopener noreferrer" id="ijgs3k" class="keyword-tag title-sans gjs-t-link">arXiv: 2511.01821</a></div></div></div><div id="ivmbez" class="research-card card-glow group"><a href="https://arxiv.org/abs/2409.11603" target="_blank" rel="noopener noreferrer" class="publication-tile-link" tabindex="-1" aria-hidden="true"></a><div id="iqdmej" class="research-card-static"><div id="iwha8d" class="research-card-head"><div id="ioj96z" class="research-card-body"><div id="iq05pn" class="research-labels"><span id="ippidk" class="research-label title-sans">Preprint</span><span id="i6d8b7" class="research-label title-sans">Submitted</span></div><h3 id="ie01k1" class="research-title title-sans">Bohr-Sommerfeld profile surgeries and Disk Potentials</h3><p id="i0m038" class="research-teaser">This project develops new surgeries on Lagrangians based on fillings of Bohr Sommerfeld covers and as an application proves existence of exotic ( more than lifts of Vianna! ) monotone tori in projective spaces and some other toric symplectic manifolds.</p></div></div><div id="ix0iwr" class="research-card-meta"><a href="https://arxiv.org/abs/2409.11603" target="_blank" rel="noopener noreferrer" id="iqzhq1" class="keyword-tag title-sans gjs-t-link">arXiv: 2409.11603</a><a href="https://www.youtube.com/watch?v=zx8ilKKs_mw" target="_blank" rel="noopener noreferrer" class="research-action-link title-sans gjs-t-link video-tag">YouTube: Talk</a></div></div></div><div id="iarhr2" class="research-card card-glow group"><a href="https://arxiv.org/abs/2401.13024" target="_blank" rel="noopener noreferrer" class="publication-tile-link" tabindex="-1" aria-hidden="true"></a><div id="iqx1mf" class="research-card-static"><div id="ifsud7" class="research-card-head"><div id="imu3yk" class="research-card-body"><div id="i12gzs" class="research-labels"><span id="ihxu47" class="research-label title-sans">Preprint</span></div><h3 id="i9drtp" class="research-title title-sans">Augmentation varieties and disk potentials III</h3><p id="ipnu0y" class="research-teaser">The third paper in the series with my collaborators <b id="i288xy-2">K. Blakey, Y. Sun, </b>and<b id="i245qf-2"> Chris Woodward</b> proves a conjecture by Dimitroglou-Rizell and Golovko about disk potential of monotone Lagrangians and augmentation polynomial of their Bohr Sommerfeld covers. This project also has results on non-existence of exact fillings of certain Bohr Sommerfeld covers.</p><div id="i2dzdyj"><br id="in5d1of"/></div><p></p></div></div><div id="i7ekdu" class="research-card-meta"><a href="https://arxiv.org/abs/2401.13024" target="_blank" rel="noopener noreferrer" id="igbsgr" class="keyword-tag title-sans gjs-t-link">arXiv: 2401.13024</a></div></div></div><div id="ilsacl" class="research-card card-glow group"><a href="https://arxiv.org/abs/2401.13021" target="_blank" rel="noopener noreferrer" class="publication-tile-link" tabindex="-1" aria-hidden="true"></a><div id="iazf9i" class="research-card-static"><div id="i1ypxq" class="research-card-head"><div id="iu2wvb" class="research-card-body"><div id="i41iph" class="research-labels"><span id="ilsvwn" class="research-label title-sans">Preprint</span></div><h3 id="ijzhuh" class="research-title title-sans">Augmentation varieties and disk potentials II</h3><p id="ic51fj" class="research-teaser">The second paper in the series with my collaborators <b id="i288xy">K. Blakey, Y. Sun, </b>and<b id="i245qf"> Chris Woodward</b> constructs the Legendrian contact homology ( aka Chekanov - Eliashberg dga).</p><div id="ifwlgsw"><br id="isp0mm9"/></div><p></p></div></div><div id="ip7mzh" class="research-card-meta"><a href="https://arxiv.org/abs/2401.13021" target="_blank" rel="noopener noreferrer" id="idu0so" class="keyword-tag title-sans gjs-t-link">arXiv: 2401.13021</a></div></div></div><div id="i2ydp1" class="research-card card-glow group"><a href="https://arxiv.org/abs/2310.17821" target="_blank" rel="noopener noreferrer" class="publication-tile-link" tabindex="-1" aria-hidden="true"></a><div id="i4xu2w" class="research-card-static"><div id="i6ots6" class="research-card-head"><div id="ichxuw" class="research-card-body"><div id="itz24b" class="research-labels"><span id="iwzis6" class="research-label title-sans">Series</span><span id="iimk9i" class="research-label title-sans">Submitted</span></div><h3 id="iwhc1d" class="research-title title-sans">Augmentation varieties and disk potentials I</h3><p id="izgtzr" class="research-teaser">The first paper in the series with my collaborators <b id="i3y4uz">K. Blakey, Y. Sun, </b>and<b id="i2g31b"> Chris Woodward</b> deals with the foundations of disk counting for Bohr Sommerfeld Legendrian covers.</p></div></div><div id="ij5xr7" class="research-card-meta"><a href="https://arxiv.org/abs/2310.17821" target="_blank" rel="noopener noreferrer" id="i2qg9y" class="keyword-tag title-sans gjs-t-link">arXiv: 2310.17821</a></div><div id="iyvr2t" class="research-links"><a href="https://www.youtube.com/watch?v=-8SM4vfx97Y" target="_blank" rel="noopener noreferrer" id="ibm1ec" class="research-action-link title-sans gjs-t-link video-tag">YouTube: Zoominar </a><a href="https://www.youtube.com/watch?v=eUUo7K9TbVQ" target="_blank" rel="noopener noreferrer" id="ihzq7n" class="research-action-link title-sans gjs-t-link video-tag">YouTube: IAS/PU</a></div></div></div><div id="ivk7na" class="research-card card-glow group"><a href="https://arxiv.org/abs/2307.06934" target="_blank" rel="noopener noreferrer" class="publication-tile-link" tabindex="-1" aria-hidden="true"></a><div id="isi8cl" class="research-card-static"><div id="iexj45" class="research-card-head"><div id="i5puwi" class="research-card-body"><div id="i77isg" class="research-labels"><span id="ieegfb" class="research-label title-sans">Journal article</span><span id="iyzovi" class="research-label title-sans">Journal of Fixed Point Theory and Applications</span></div><h3 id="ipugyb" class="research-title title-sans">Infinitely many monotone Lagrangian tori in higher projective spaces</h3><p id="i0l37h" class="research-teaser">In this joint project with<b id="ixvryc"> Amanda Hirschi</b> and<b id="ilrfgi"> Luya Wang</b> we prove existence of infinitely many Hamiltonian isotopy classes of monotone Lagrangian tori in projective spaces.</p></div></div><div id="iilpoz" class="research-card-meta"><a href="https://arxiv.org/abs/2307.06934" target="_blank" rel="noopener noreferrer" id="ids67t" class="keyword-tag title-sans gjs-t-link">arXiv: 2307.06934</a></div></div></div><div id="iwe9sq" class="research-card card-glow group"><a href="https://www.sciencedirect.com/science/article/pii/S0001870825003238" target="_blank" rel="noopener noreferrer" class="publication-tile-link" tabindex="-1" aria-hidden="true"></a><div id="iz03ns" class="research-card-static"><div id="ijjma1" class="research-card-head"><div id="irke89" class="research-card-body"><div id="if9q5i" class="research-labels"><span id="i3p928" class="research-label title-sans">Journal article</span><span id="i5fnmj" class="research-label title-sans">Advances in Mathematics</span></div><h3 id="i7tvbh" class="research-title title-sans">Floer Cohomology and Higher Mutations</h3><p id="i391rg" class="research-teaser">This paper develops tools for comparing disk potentials using SFT neckstretching and extends Pascaleff-Tonkonogs notion of higher mutations to non-toric Lagrangians.</p></div></div><div id="iot7lh" class="research-card-meta"><a href="https://www.sciencedirect.com/science/article/pii/S0001870825003238" target="_blank" rel="noopener noreferrer" id="ir40ua" class="keyword-tag title-sans gjs-t-link">Open access link</a><a href="https://www.youtube.com/watch?v=EETjiFyODuM" target="_blank" rel="noopener noreferrer" id="ib01bm" class="research-action-link title-sans gjs-t-link video-tag">YouTube: WHVSS</a></div><div id="i55hwc" class="research-links"></div></div></div></div></section><section id="notes" class="section-anchor notes-section">
-  <div class="section-header">
-    <div class="section-title-group">
-      <h2 class="gjs-t-h2 section-title title-sans">Notes</h2>
-    </div>
-  </div>
-  <div class="research-grid notes-grid" style="grid-template-columns: minmax(0, 1fr);">
-    <div class="research-card card-glow group">
-      <div class="research-card-static">
-        <div class="research-card-head">
-          <div class="research-card-body">
-            <div class="research-labels"><span class="research-label title-sans">Note</span></div>
-            <h3 class="research-title title-sans">Note on cylindrical contact homology</h3>
-            <p class="research-teaser">This note compares cylindrical contact homology computations for two Morse perturbations on the Brieskorn manifold Σ(2,4,5), illustrating the difficulties with invariance over integer coefficients.</p>
+      </header>
+      <main id="i9qu6" class="main-content">
+        <section id="about" class="section-anchor about-section">
+          <div id="iml4g" class="card-glow about-card about-card-reversed">
+            <div id="i0oua" class="profile-photo-panel photo-panel-right">
+              <img src="images/page_photo.jpeg" alt="Academic profile portrait" id="i0z8l" class="profile-photo">
+            </div>
+            <div id="if7in" class="about-content">
+              <div id="i4sdf" class="about-intro-block">
+                <div id="in59h" class="about-heading-group">
+                  <p id="itvyo" class="section-eyebrow title-sans"><br id="i520g1"></p>
+                  <h1 id="id25v" class="gjs-t-h1 main-heading title-sans"><span id="imwppg">Soham Chanda</span><span id="iwe6lj">সোহম চন্দ</span></h1>
+                  <div id="ideip" class="divider"></div>
+                </div>
+                <div id="ina1u" class="summary-stats">
+                  <div id="iwi9c" class="soft-ring stat-card">
+                    <p id="iahhs" class="stat-label title-sans">Field</p>
+                    <p id="i8e0h" class="stat-value title-sans">Symplectic and Contact Topology
+                      <br id="ipy809"><br id="is434p"></p>
+                  </div>
+                  <div id="intr5" class="soft-ring stat-card">
+                    <p id="ifu4l" class="stat-label title-sans">Institution</p>
+                    <p id="itqjj" class="stat-value title-sans">University of Southern California </p>
+                  </div>
+                </div>
+                <div id="i10yy" class="bio-text">
+                  <p id="ixu09">I am a Herbert and Ruth Busemann Assistant Professor (postdoc) at the University of Southern California from 2024-2027.</p>
+                  <div id="inednj">I obtained my PhD from <a id="is8y32" href="https://www.math.rutgers.edu/"><u id="i0p01">Rutgers</u></a> under the guidance of <a id="ite57z" href="http://sites.math.rutgers.edu/~ctw/"><u id="irguvb">Chris Woodward</u></a>.</div>
+                  <div id="ifull">
+                    <br id="i8evh">
+                  </div>
+                  <div id="i9xiw">My CV can be found <a href="https://drive.google.com/file/d/189NaNOTL1Q3sZfrSN73_DrzI1x1N9Kcg/view?usp=sharing" id="ikqml" class="gjs-t-link"><u id="ib8ss4">here</u></a>. </div>
+                  <div id="irsmp">
+                    <br id="i9i7a">
+                  </div>
+                  <div id="ihchb">
+                    <b id="ibafl">I will be on the academic job market this Fall, looking for positions starting in Fall 2027.</b>
+                  </div>
+                  <p></p>
+                  <p id="i2e4c"><br id="iba1p"></p>
+                </div>
+              </div>
+              <div id="iidy3" class="about-actions">
+                <a href="#research" id="is5xp" class="gjs-t-button primary-button"><span id="ih2sa">View research</span></a>
+              </div>
+            </div>
           </div>
-        </div>
-        
-        <div class="research-card-meta"><a href="https://drive.google.com/file/d/1oQ8Euo9LsrP7_AkRr4Fvy_4_9fw2CvPK/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="keyword-tag title-sans gjs-t-link">Read here</a></div>
-      </div>
-    </div>
-    <div class="research-card card-glow group">
-      <div class="research-card-static">
-        <div class="research-card-head">
-          <div class="research-card-body">
-            <div class="research-labels"><span class="research-label title-sans">Minicourse notes</span></div>
-            <h3 class="research-title title-sans">Notes for minicourse on Global Kuranishi Charts</h3>
-            <p class="research-teaser">These notes from my minicourse at the Rutgers Symplectic Summer School 2026 explain why Kuranishi charts are needed and introduce the construction of global charts for genus zero pseudoholomorphic curves following Abouzaid, McLean and Smith.</p>
+        </section>
+        <section id="research" class="section-anchor research-section">
+          <div id="iszuk" class="section-header">
+            <div id="ijxy9" class="section-title-group">
+              <p id="igtsj" class="section-eyebrow title-sans">Research</p>
+              <h2 id="i29gg" class="gjs-t-h2 section-title title-sans">Preprints and publications</h2>
+              <p id="i329f" class="section-description"><br></p>
+            </div>
           </div>
-        </div>
-        
-        <div class="research-card-meta"><a href="https://drive.google.com/file/d/1p4Fffm8hB8m6QmsCvo8qZq1desN_6o35/view?usp=share_link" target="_blank" rel="noopener noreferrer" class="keyword-tag title-sans gjs-t-link">Read here</a></div>
-      </div>
-    </div>
-  </div>
-</section><section id="videos" class="section-anchor videos-section">
-  <div class="section-header">
-    <div class="section-title-group">
-      <h2 class="gjs-t-h2 section-title title-sans">Videos</h2>
-    </div>
-  </div>
-  <div class="research-grid">
-    <div class="research-card card-glow group">
-      <div class="research-card-static">
-        <a class="video-thumbnail" href="https://www.youtube.com/watch?v=zx8ilKKs_mw" target="_blank" rel="noopener noreferrer" aria-label="Watch Bohr-Sommerfeld profile surgeries and Disk Potentials on YouTube">
-          <img src="https://i.ytimg.com/vi/zx8ilKKs_mw/hqdefault.jpg" alt="YouTube thumbnail for Bohr-Sommerfeld profile surgeries and Disk Potentials" loading="lazy" width="480" height="360"/>
-          <span class="video-play" aria-hidden="true">&#9654;</span>
+          <div id="iluap" class="research-grid">
+            <article class="research-card card-glow">
+              <h3 class="research-title"><button type="button" class="paper-title" aria-controls="paper-2611-10108" aria-expanded="false">Appendix to Lagrangian tori in the 3d Quadric and mirror symmetry</button></h3>
+              <p class="paper-collaborators">With Joé Brendel and Andrea Piccirilli</p>
+              <div class="research-card-meta">
+                <a href="https://arxiv.org/abs/2611.10108" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2611.10108</a>
+              </div>
+              <div id="paper-2611-10108" hidden="hidden" class="paper-description">
+                <p class="research-teaser">In this appendix with Joé Brendel and Andrea Piccirilli, we construct the Chekanov Oakley–Usher torus using a double solid torus mutation and compute its disk potential using wall-crossing results.</p>
+                <p class="research-labels">Preprint · Appendix</p>
+              </div>
+            </article>
+            <article class="research-card card-glow">
+              <h3 class="research-title"><button type="button" class="paper-title" aria-controls="paper-2610-11189" aria-expanded="false">Classical cylindrical contact homology is not invariant over ℤ</button></h3>
+              <div class="research-card-meta">
+                <a href="https://arxiv.org/abs/2610.11189" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2610.11189</a>
+              </div>
+              <div id="paper-2610-11189" hidden="hidden" class="paper-description">
+                <p class="research-teaser">This paper shows that classical cylindrical contact homology over integers, decomposed by free homotopy class, can change with the hypertight contact form.</p>
+                <p class="research-labels">Preprint</p>
+              </div>
+            </article>
+            <article class="research-card card-glow">
+              <h3 class="research-title"><button type="button" class="paper-title" aria-controls="paper-2511-01821" aria-expanded="false">A contact homotopy type</button></h3>
+              <p class="paper-collaborators">With Amanda Hirschi</p>
+              <div class="research-card-meta">
+                <a href="https://arxiv.org/abs/2511.01821" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2511.01821</a>
+              </div>
+              <div id="paper-2511-01821" hidden="hidden" class="paper-description">
+                <p class="research-teaser">In this joint project with Amanda Hirschi, we construct global Kuranishi charts for genus zero SFT curves and use them to construct a contact flow category.</p>
+                <p class="research-labels">Preprint · Submitted</p>
+              </div>
+            </article>
+            <article class="research-card card-glow">
+              <h3 class="research-title"><button type="button" class="paper-title" aria-controls="paper-2409-11603" aria-expanded="false">Bohr-Sommerfeld profile surgeries and Disk Potentials</button></h3>
+              <div class="research-card-meta">
+                <a href="https://arxiv.org/abs/2409.11603" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2409.11603</a>
+                <a href="https://www.youtube.com/watch?v=zx8ilKKs_mw" target="_blank" rel="noopener noreferrer" class="research-action-link">YouTube: Talk</a>
+              </div>
+              <div id="paper-2409-11603" hidden="hidden" class="paper-description">
+                <p class="research-teaser">This project develops new surgeries on Lagrangians based on fillings of Bohr Sommerfeld covers and as an application proves existence of exotic ( more than lifts of Vianna! ) monotone tori in projective spaces and some other toric symplectic manifolds.</p>
+                <p class="research-labels">Preprint · Submitted</p>
+              </div>
+            </article>
+            <article class="research-card card-glow">
+              <h3 class="research-title"><button type="button" class="paper-title" aria-controls="paper-2401-13024" aria-expanded="false">Augmentation varieties and disk potentials III</button></h3>
+              <p class="paper-collaborators">With K. Blakey, Y. Sun, and Chris Woodward</p>
+              <div class="research-card-meta">
+                <a href="https://arxiv.org/abs/2401.13024" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2401.13024</a>
+              </div>
+              <div id="paper-2401-13024" hidden="hidden" class="paper-description">
+                <p class="research-teaser">The third paper in the series with my collaborators K. Blakey, Y. Sun, and Chris Woodward proves a conjecture by Dimitroglou-Rizell and Golovko about disk potential of monotone Lagrangians and augmentation polynomial of their Bohr Sommerfeld covers. This project also has results on non-existence of exact fillings of certain Bohr Sommerfeld covers.</p>
+                <p class="research-labels">Preprint</p>
+              </div>
+            </article>
+            <article class="research-card card-glow">
+              <h3 class="research-title"><button type="button" class="paper-title" aria-controls="paper-2401-13021" aria-expanded="false">Augmentation varieties and disk potentials II</button></h3>
+              <p class="paper-collaborators">With K. Blakey, Y. Sun, and Chris Woodward</p>
+              <div class="research-card-meta">
+                <a href="https://arxiv.org/abs/2401.13021" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2401.13021</a>
+              </div>
+              <div id="paper-2401-13021" hidden="hidden" class="paper-description">
+                <p class="research-teaser">The second paper in the series with my collaborators K. Blakey, Y. Sun, and Chris Woodward constructs the Legendrian contact homology ( aka Chekanov - Eliashberg dga).</p>
+                <p class="research-labels">Preprint</p>
+              </div>
+            </article>
+            <article class="research-card card-glow">
+              <h3 class="research-title"><button type="button" class="paper-title" aria-controls="paper-2310-17821" aria-expanded="false">Augmentation varieties and disk potentials I</button></h3>
+              <p class="paper-collaborators">With K. Blakey, Y. Sun, and Chris Woodward</p>
+              <div class="research-card-meta">
+                <a href="https://arxiv.org/abs/2310.17821" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2310.17821</a>
+                <a href="https://www.youtube.com/watch?v=-8SM4vfx97Y" target="_blank" rel="noopener noreferrer" class="research-action-link">YouTube: Zoominar</a>
+                <a href="https://www.youtube.com/watch?v=eUUo7K9TbVQ" target="_blank" rel="noopener noreferrer" class="research-action-link">YouTube: IAS/PU</a>
+              </div>
+              <div id="paper-2310-17821" hidden="hidden" class="paper-description">
+                <p class="research-teaser">The first paper in the series with my collaborators K. Blakey, Y. Sun, and Chris Woodward deals with the foundations of disk counting for Bohr Sommerfeld Legendrian covers.</p>
+                <p class="research-labels">Series · Submitted</p>
+              </div>
+            </article>
+            <article class="research-card card-glow">
+              <h3 class="research-title"><button type="button" class="paper-title" aria-controls="paper-2307-06934" aria-expanded="false">Infinitely many monotone Lagrangian tori in higher projective spaces</button></h3>
+              <p class="paper-collaborators">With Amanda Hirschi and Luya Wang</p>
+              <div class="research-card-meta">
+                <a href="https://arxiv.org/abs/2307.06934" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2307.06934</a>
+              </div>
+              <div id="paper-2307-06934" hidden="hidden" class="paper-description">
+                <p class="research-teaser">In this joint project with Amanda Hirschi and Luya Wang we prove existence of infinitely many Hamiltonian isotopy classes of monotone Lagrangian tori in projective spaces.</p>
+                <p class="research-labels">Journal article · Journal of Fixed Point Theory and Applications</p>
+              </div>
+            </article>
+            <article class="research-card card-glow">
+              <h3 class="research-title"><button type="button" class="paper-title" aria-controls="paper-2301-08311" aria-expanded="false">Floer Cohomology and Higher Mutations</button></h3>
+              <div class="research-card-meta">
+                <a href="https://arxiv.org/abs/2301.08311" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2301.08311</a>
+                <a href="https://www.youtube.com/watch?v=EETjiFyODuM" target="_blank" rel="noopener noreferrer" class="research-action-link">YouTube: WHVSS</a>
+              </div>
+              <div id="paper-2301-08311" hidden="hidden" class="paper-description">
+                <p class="research-teaser">This paper develops tools for comparing disk potentials using SFT neckstretching and extends Pascaleff-Tonkonogs notion of higher mutations to non-toric Lagrangians.</p>
+                <p class="research-labels">Journal article · Advances in Mathematics · <a href="https://www.sciencedirect.com/science/article/pii/S0001870825003238" target="_blank" rel="noopener noreferrer" class="journal-link">Open access article</a></p>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section id="notes" class="section-anchor notes-section">
+          <div class="section-header">
+            <div class="section-title-group">
+              <h2 class="gjs-t-h2 section-title title-sans">Notes</h2>
+            </div>
+          </div>
+          <div class="research-grid notes-grid" style="grid-template-columns: minmax(0, 1fr);">
+            <div class="research-card card-glow group">
+              <div class="research-card-static">
+                <div class="research-card-head">
+                  <div class="research-card-body">
+                    <div class="research-labels">
+                      <span class="research-label title-sans">Note</span>
+                    </div>
+                    <h3 class="research-title title-sans">Note on cylindrical contact homology</h3>
+                    <p class="research-teaser">This note compares cylindrical contact homology computations for two Morse perturbations on the Brieskorn manifold Σ(2,4,5), illustrating the difficulties with invariance over integer coefficients.</p>
+                  </div>
+                </div>
+                <div class="research-card-meta">
+                  <a href="https://drive.google.com/file/d/1oQ8Euo9LsrP7_AkRr4Fvy_4_9fw2CvPK/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="keyword-tag title-sans gjs-t-link">Read here</a>
+                </div>
+              </div>
+            </div>
+            <div class="research-card card-glow group">
+              <div class="research-card-static">
+                <div class="research-card-head">
+                  <div class="research-card-body">
+                    <div class="research-labels">
+                      <span class="research-label title-sans">Minicourse notes</span>
+                    </div>
+                    <h3 class="research-title title-sans">Notes for minicourse on Global Kuranishi Charts</h3>
+                    <p class="research-teaser">These notes from my minicourse at the Rutgers Symplectic Summer School 2026 explain why Kuranishi charts are needed and introduce the construction of global charts for genus zero pseudoholomorphic curves following Abouzaid, McLean and Smith.</p>
+                  </div>
+                </div>
+                <div class="research-card-meta">
+                  <a href="https://drive.google.com/file/d/1p4Fffm8hB8m6QmsCvo8qZq1desN_6o35/view?usp=share_link" target="_blank" rel="noopener noreferrer" class="keyword-tag title-sans gjs-t-link">Read here</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="videos" class="section-anchor videos-section">
+          <div class="section-header">
+            <div class="section-title-group">
+              <h2 class="gjs-t-h2 section-title title-sans">Videos</h2>
+            </div>
+          </div>
+          <div class="research-grid">
+            <div class="research-card card-glow group">
+              <div class="research-card-static">
+                <a class="video-thumbnail" href="https://www.youtube.com/watch?v=zx8ilKKs_mw" target="_blank" rel="noopener noreferrer" aria-label="Watch Bohr-Sommerfeld profile surgeries and Disk Potentials on YouTube">
+          <img src="https://i.ytimg.com/vi/zx8ilKKs_mw/hqdefault.jpg" alt="YouTube thumbnail for Bohr-Sommerfeld profile surgeries and Disk Potentials" loading="lazy" width="480" height="360">
+          <span class="video-play" aria-hidden="true">▶</span>
         </a>
-        <div class="research-card-head">
-          <div class="research-card-body">
-            <div class="research-labels"><span class="research-label title-sans">Video</span></div>
-            <h3 class="research-title title-sans">Bohr-Sommerfeld profile surgeries and Disk Potentials</h3>
-            <p class="research-teaser">Talk</p>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="research-card card-glow group">
-      <div class="research-card-static">
-        <a class="video-thumbnail" href="https://www.youtube.com/watch?v=EETjiFyODuM" target="_blank" rel="noopener noreferrer" aria-label="Watch Floer Cohomology and Higher Mutations on YouTube">
-          <img src="https://i.ytimg.com/vi/EETjiFyODuM/hqdefault.jpg" alt="YouTube thumbnail for Floer Cohomology and Higher Mutations" loading="lazy" width="480" height="360"/>
-          <span class="video-play" aria-hidden="true">&#9654;</span>
+                <div class="research-card-head">
+                  <div class="research-card-body">
+                    <div class="research-labels">
+                      <span class="research-label title-sans">Video</span>
+                    </div>
+                    <h3 class="research-title title-sans">Bohr-Sommerfeld profile surgeries and Disk Potentials</h3>
+                    <p class="research-teaser">Talk</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="research-card card-glow group">
+              <div class="research-card-static">
+                <a class="video-thumbnail" href="https://www.youtube.com/watch?v=EETjiFyODuM" target="_blank" rel="noopener noreferrer" aria-label="Watch Floer Cohomology and Higher Mutations on YouTube">
+          <img src="https://i.ytimg.com/vi/EETjiFyODuM/hqdefault.jpg" alt="YouTube thumbnail for Floer Cohomology and Higher Mutations" loading="lazy" width="480" height="360">
+          <span class="video-play" aria-hidden="true">▶</span>
         </a>
-        <div class="research-card-head">
-          <div class="research-card-body">
-            <div class="research-labels"><span class="research-label title-sans">Video</span></div>
-            <h3 class="research-title title-sans">Floer Cohomology and Higher Mutations</h3>
-            <p class="research-teaser">Western Hemisphere Virtual Symplectic Seminar</p>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="research-card card-glow group">
-      <div class="research-card-static">
-        <a class="video-thumbnail" href="https://www.youtube.com/watch?v=-8SM4vfx97Y" target="_blank" rel="noopener noreferrer" aria-label="Watch Augmentation Varieties and Disk Potential — Symplectic Geometry Zoominar on YouTube">
-          <img src="https://i.ytimg.com/vi/-8SM4vfx97Y/hqdefault.jpg" alt="Augmentation Varieties and Disk Potential — Symplectic Geometry Zoominar" loading="lazy" width="480" height="360"/>
-          <span class="video-play" aria-hidden="true">&#9654;</span>
+                <div class="research-card-head">
+                  <div class="research-card-body">
+                    <div class="research-labels">
+                      <span class="research-label title-sans">Video</span>
+                    </div>
+                    <h3 class="research-title title-sans">Floer Cohomology and Higher Mutations</h3>
+                    <p class="research-teaser">Western Hemisphere Virtual Symplectic Seminar</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="research-card card-glow group">
+              <div class="research-card-static">
+                <a class="video-thumbnail" href="https://www.youtube.com/watch?v=-8SM4vfx97Y" target="_blank" rel="noopener noreferrer" aria-label="Watch Augmentation Varieties and Disk Potential — Symplectic Geometry Zoominar on YouTube">
+          <img src="https://i.ytimg.com/vi/-8SM4vfx97Y/hqdefault.jpg" alt="Augmentation Varieties and Disk Potential — Symplectic Geometry Zoominar" loading="lazy" width="480" height="360">
+          <span class="video-play" aria-hidden="true">▶</span>
         </a>
-        <div class="research-card-head">
-          <div class="research-card-body">
-            <div class="research-labels"><span class="research-label title-sans">Video</span></div>
-            <h3 class="research-title title-sans">Augmentation Varieties and Disk Potential</h3>
-            <p class="research-teaser">Symplectic Geometry Zoominar</p>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="research-card card-glow group">
-      <div class="research-card-static">
-        <a class="video-thumbnail" href="https://www.youtube.com/watch?v=eUUo7K9TbVQ" target="_blank" rel="noopener noreferrer" aria-label="Watch Augmentation Varieties and Disk Potential — IAS/Princeton Symplectic Geometry Seminar on YouTube">
-          <img src="https://i.ytimg.com/vi/eUUo7K9TbVQ/hqdefault.jpg" alt="Augmentation Varieties and Disk Potential — IAS/Princeton Symplectic Geometry Seminar" loading="lazy" width="480" height="360"/>
-          <span class="video-play" aria-hidden="true">&#9654;</span>
+                <div class="research-card-head">
+                  <div class="research-card-body">
+                    <div class="research-labels">
+                      <span class="research-label title-sans">Video</span>
+                    </div>
+                    <h3 class="research-title title-sans">Augmentation Varieties and Disk Potential</h3>
+                    <p class="research-teaser">Symplectic Geometry Zoominar</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="research-card card-glow group">
+              <div class="research-card-static">
+                <a class="video-thumbnail" href="https://www.youtube.com/watch?v=eUUo7K9TbVQ" target="_blank" rel="noopener noreferrer" aria-label="Watch Augmentation Varieties and Disk Potential — IAS/Princeton Symplectic Geometry Seminar on YouTube">
+          <img src="https://i.ytimg.com/vi/eUUo7K9TbVQ/hqdefault.jpg" alt="Augmentation Varieties and Disk Potential — IAS/Princeton Symplectic Geometry Seminar" loading="lazy" width="480" height="360">
+          <span class="video-play" aria-hidden="true">▶</span>
         </a>
-        <div class="research-card-head">
-          <div class="research-card-body">
-            <div class="research-labels"><span class="research-label title-sans">Video</span></div>
-            <h3 class="research-title title-sans">Augmentation Varieties and Disk Potential</h3>
-            <p class="research-teaser">IAS/Princeton Symplectic Geometry Seminar</p>
+                <div class="research-card-head">
+                  <div class="research-card-body">
+                    <div class="research-labels">
+                      <span class="research-label title-sans">Video</span>
+                    </div>
+                    <h3 class="research-title title-sans">Augmentation Varieties and Disk Potential</h3>
+                    <p class="research-teaser">IAS/Princeton Symplectic Geometry Seminar</p>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section><section id="teaching" class="section-anchor teaching-section">
-  <div class="section-header">
-    <div class="section-title-group">
-      <p class="section-eyebrow title-sans">Teaching</p>
-      <h2 class="gjs-t-h2 section-title title-sans">Teaching at USC</h2>
-      <p class="section-description">Course instructor, Department of Mathematics, University of Southern California</p>
-    </div>
-  </div>
-  <div class="research-grid">
-    <div class="research-card card-glow group">
-      <div class="research-card-static">
-        <div class="research-card-head">
-          <div class="research-card-body">
-            <div class="research-labels"><span class="research-label title-sans">MATH 440</span></div>
-            <h3 class="research-title title-sans">Topology</h3>
-            <p class="research-teaser">Fall 2024 &amp; Fall 2026</p>
+        </section>
+        <section id="teaching" class="section-anchor teaching-section">
+          <div class="section-header">
+            <div class="section-title-group">
+              <p class="section-eyebrow title-sans">Teaching</p>
+              <h2 class="gjs-t-h2 section-title title-sans">Teaching at USC</h2>
+              <p class="section-description">Course instructor, Department of Mathematics, University of Southern California</p>
+            </div>
           </div>
-        </div>
-      </div>
-    </div>
-    <div class="research-card card-glow group">
-      <div class="research-card-static">
-        <div class="research-card-head">
-          <div class="research-card-body">
-            <div class="research-labels"><span class="research-label title-sans">MATH 435</span></div>
-            <h3 class="research-title title-sans">Introduction to Differential Geometry</h3>
-            <p class="research-teaser">Spring 2025</p>
+          <div class="research-grid">
+            <div class="research-card card-glow group">
+              <div class="research-card-static">
+                <div class="research-card-head">
+                  <div class="research-card-body">
+                    <div class="research-labels">
+                      <span class="research-label title-sans">MATH 440</span>
+                    </div>
+                    <h3 class="research-title title-sans">Topology</h3>
+                    <p class="research-teaser">Fall 2024 &amp; Fall 2026</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="research-card card-glow group">
+              <div class="research-card-static">
+                <div class="research-card-head">
+                  <div class="research-card-body">
+                    <div class="research-labels">
+                      <span class="research-label title-sans">MATH 435</span>
+                    </div>
+                    <h3 class="research-title title-sans">Introduction to Differential Geometry</h3>
+                    <p class="research-teaser">Spring 2025</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="research-card card-glow group">
+              <div class="research-card-static">
+                <div class="research-card-head">
+                  <div class="research-card-body">
+                    <div class="research-labels">
+                      <span class="research-label title-sans">MATH 118</span>
+                    </div>
+                    <h3 class="research-title title-sans">Calculus for Business and Economics Majors</h3>
+                    <p class="research-teaser">Fall 2025</p>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
-        </div>
-      </div>
-    </div>
-    <div class="research-card card-glow group">
-      <div class="research-card-static">
-        <div class="research-card-head">
-          <div class="research-card-body">
-            <div class="research-labels"><span class="research-label title-sans">MATH 118</span></div>
-            <h3 class="research-title title-sans">Calculus for Business and Economics Majors</h3>
-            <p class="research-teaser">Fall 2025</p>
+        </section>
+        <section id="seminars" class="section-anchor seminars-section">
+          <div id="icozgn" class="plain-section-box card-glow">
+            <div id="i5vcqw" class="section-title-group">
+              <p id="iswyyu" class="section-eyebrow title-sans">Seminars and Events</p>
+              <h2 id="i25zoi" class="gjs-t-h2 section-title title-sans">Seminars and events</h2>
+            </div>
+            <div class="divider"></div>
+            <div id="iy644f" class="plain-text-block">
+              <ul id="i2s4na">
+                <li>I co-organized a <a id="isb459" href="https://www.ams.org/meetings/sectional/2325_special.html" class="gjs-t-link">sectional meeting</a> at the AMS Spring Western Sectional 2025.</li>
+                <li id="ii0u7z">I have been co-organizing the <a href="https://sites.google.com/usc.edu/topologyseminar" class="gjs-t-link">USC Topology seminar</a> since 2024.</li>
+                <li>I co-organized the Rutgers Symplectic Geometry seminar from 2022 to 2024.</li>
+                <li>I organized the Graduate Student Geometry and Topology seminar at Rutgers from 2020 to 2022.</li>
+              </ul>
+            </div>
           </div>
-        </div>
-      </div>
+        </section>
+        <section id="travel" class="section-anchor">
+          <div id="inrtr9" class="card-glow plain-section-box">
+            <div id="izd6g6" class="section-header">
+              <div id="iabbqx" class="section-title-group">
+                <p id="issu4z" class="section-eyebrow title-sans">Travel</p>
+                <h2 id="i9jkrz" class="gjs-t-h2 section-title title-sans">Upcoming  conferences, and visits</h2>
+              </div>
+            </div>
+            <div id="ibgeec6" class="plain-text-block">
+              <ul id="ifecow">
+                <li id="i8762i">ICM 2026, Philadephia — July 23–30</li>
+                <li>Rutgers Symplectic Summer School — August 17–22</li>
+                <li id="ieo2ni">Lagrangian Floer Theory and Applications, Harvard — September 28–October 2</li>
+                <li>Machine Learning for Mathematics, SLMath — March 8–15, 2027</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </main>
     </div>
-  </div>
-</section><section id="seminars" class="section-anchor seminars-section"><div id="icozgn" class="plain-section-box card-glow"><div id="i5vcqw" class="section-title-group"><p id="iswyyu" class="section-eyebrow title-sans">Seminars and Events</p><h2 id="i25zoi" class="gjs-t-h2 section-title title-sans">Seminars and events</h2></div><div class="divider"></div><div id="iy644f" class="plain-text-block"><ul id="i2s4na"><li>I co-organized a <a id="isb459" href="https://www.ams.org/meetings/sectional/2325_special.html" target="" class="gjs-t-link">sectional meeting</a> at the AMS Spring Western Sectional 2025.</li><li id="ii0u7z">I have been co-organizing the <a href="https://sites.google.com/usc.edu/topologyseminar" target="" class="gjs-t-link">USC Topology seminar</a> since 2024.</li><li>I co-organized the Rutgers Symplectic Geometry seminar from 2022 to 2024.</li><li>I organized the Graduate Student Geometry and Topology seminar at Rutgers from 2020 to 2022.</li></ul></div></div></section><section id="travel" class="section-anchor"><div id="inrtr9" class="card-glow plain-section-box"><div id="izd6g6" class="section-header"><div id="iabbqx" class="section-title-group"><p id="issu4z" class="section-eyebrow title-sans">Travel</p><h2 id="i9jkrz" class="gjs-t-h2 section-title title-sans">Upcoming  conferences, and visits</h2></div></div><div id="ibgeec6" class="plain-text-block"><ul id="ifecow"><li id="i8762i">ICM 2026, Philadephia — July 23–30</li><li>Rutgers Symplectic Summer School — August 17–22</li><li id="ieo2ni">Lagrangian Floer Theory and Applications, Harvard — September 28–October 2</li><li>Machine Learning for Mathematics, SLMath — March 8–15, 2027</li></ul></div></div></section></main></div><script id="izijo4">
-      (function() {
-        const cards = document.querySelectorAll('.research-card');
-        cards.forEach(function(card) {
-          const toggle = card.querySelector('button');
-          if (toggle) {
-            function onToggle() {
-              card.classList.toggle('open');
-            }
-            toggle.addEventListener('click', onToggle);
-            card.addEventListener('keydown', function(e) {
-              if (e.key === 'Enter' || e.key === ' ') {
-                e.preventDefault();
-                onToggle();
-              }
-            });
-          }
-        });
+    <script id="izijo4">
+    const researchHover = window.matchMedia('(width > 720px) and (hover: hover) and (pointer: fine)');
 
-        const sections = document.querySelectorAll('section[id]');
-        const links = document.querySelectorAll('.nav-link');
+    document.querySelectorAll('#research .paper-title').forEach((button) => {
+      const card = button.closest('.research-card');
+      const description = document.getElementById(button.getAttribute('aria-controls'));
+      let pinned = false;
 
-        function updateActiveLink() {
-          let current = '';
-          const offset = 160;
-          sections.forEach(function(section) {
-            const top = section.offsetTop - offset;
-            const bottom = top + section.offsetHeight;
-            if (window.scrollY >= top && window.scrollY < bottom) {
-              current = section.getAttribute('id');
-            }
-          });
-          links.forEach(function(link) {
-            const target = link.getAttribute('href').replace('#', '');
-            if (target === current) {
-              link.classList.add('nav-active');
-            } else {
-              link.classList.remove('nav-active');
-            }
-          });
+      function setExpanded(expanded) {
+        button.setAttribute('aria-expanded', String(expanded));
+        description.hidden = !expanded;
+      }
+
+      function closePreview() {
+        if (!pinned && !description.contains(document.activeElement)) setExpanded(false);
+      }
+
+      card.addEventListener('pointerenter', (event) => {
+        if (researchHover.matches && event.pointerType === 'mouse') setExpanded(true);
+      });
+      card.addEventListener('pointerleave', (event) => {
+        if (event.pointerType === 'mouse') closePreview();
+      });
+      researchHover.addEventListener('change', (event) => {
+        if (!event.matches) closePreview();
+      });
+
+      card.addEventListener('focusout', (event) => {
+        const isHovered = researchHover.matches && card.matches(':hover');
+        if (!pinned && !card.contains(event.relatedTarget) && !isHovered) {
+          setExpanded(false);
         }
+      });
 
-        updateActiveLink();
-        window.addEventListener('scroll', updateActiveLink);
-      })();
-    </script></body>
+      button.addEventListener('click', () => {
+        pinned = description.hidden;
+        setExpanded(pinned);
+      });
+
+      card.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && !description.hidden) {
+          if (description.contains(document.activeElement)) button.focus();
+          pinned = false;
+          setExpanded(false);
+        }
+      });
+    });
+
+    const sections = document.querySelectorAll('main > section[id]');
+    const links = document.querySelectorAll('.nav-link');
+
+    function updateActiveLink() {
+      let current = sections[0];
+      const offset = document.querySelector('.floating-header').offsetHeight + 24;
+
+      sections.forEach((section) => {
+        if (section.getBoundingClientRect().top <= offset) current = section;
+      });
+
+      if (window.scrollY > 0 && Math.ceil(window.scrollY + window.innerHeight) >= document.documentElement.scrollHeight) {
+        current = sections[sections.length - 1];
+      }
+
+      links.forEach((link) => {
+        const active = link.hash === '#' + current.id;
+        link.classList.toggle('nav-active', active);
+        if (active) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
+    }
+
+    updateActiveLink();
+    window.addEventListener('scroll', updateActiveLink, { passive: true });
+    window.addEventListener('resize', updateActiveLink);
+  </script>
+  </body>
 </html>
 
