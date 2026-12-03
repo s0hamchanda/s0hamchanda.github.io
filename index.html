@@ -111,7 +111,7 @@
       overflow: hidden;
       border-radius: 12px;
     }
-    .profile-photo { display: block; width: 100%; transform: scale(1.22); transform-origin: 50% 35%; }
+    .profile-photo { display: block; width: 100%; filter: none; transform: scale(1.22); transform-origin: 50% 35%; }
     .main-heading { margin: 0; font-size: clamp(2.2rem, 5vw, 3.6rem); }
     #iwe6lj { display: block; margin-top: 8px; font-size: 0.62em; }
     .divider { border-top: 1px solid var(--edge); margin: 20px 0; }
@@ -151,8 +151,27 @@
       cursor: pointer;
     }
     .paper-collaborators { margin: 5px 0 0; color: var(--secondary); }
-    .paper-description { margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--edge); }
+    .paper-description-content { display: flow-root; min-height: 0; }
+    .paper-description-content::before {
+      content: "";
+      display: block;
+      margin-top: 12px;
+      padding-top: 8px;
+      border-top: 1px solid var(--edge);
+    }
     .paper-description .research-labels { margin: 6px 0 0; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .paper-description:not([hidden]) {
+        display: grid;
+        grid-template-rows: 1fr;
+        animation: unfold-paper 500ms ease-out;
+      }
+    }
+    @keyframes unfold-paper {
+      from { grid-template-rows: 0fr; overflow: hidden; }
+      to { grid-template-rows: 1fr; overflow: hidden; }
+    }
 
     .video-thumbnail {
       display: block;
@@ -258,8 +277,10 @@
                 <a href="https://arxiv.org/abs/2611.10108" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2611.10108</a>
               </div>
               <div id="paper-2611-10108" hidden="hidden" class="paper-description">
-                <p class="research-teaser">In this appendix with Joé Brendel and Andrea Piccirilli, we construct the Chekanov Oakley–Usher torus using a double solid torus mutation and compute its disk potential using wall-crossing results.</p>
-                <p class="research-labels">Preprint · Appendix</p>
+                <div class="paper-description-content">
+                  <p class="research-teaser">In this appendix with Joé Brendel and Andrea Piccirilli, we construct the Chekanov Oakley–Usher torus using a double solid torus mutation and compute its disk potential using wall-crossing results.</p>
+                  <p class="research-labels">Preprint · Appendix</p>
+                </div>
               </div>
             </article>
             <article class="research-card card-glow">
@@ -268,8 +289,10 @@
                 <a href="https://arxiv.org/abs/2610.11189" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2610.11189</a>
               </div>
               <div id="paper-2610-11189" hidden="hidden" class="paper-description">
-                <p class="research-teaser">This paper shows that classical cylindrical contact homology over integers, decomposed by free homotopy class, can change with the hypertight contact form.</p>
-                <p class="research-labels">Preprint</p>
+                <div class="paper-description-content">
+                  <p class="research-teaser">This paper shows that classical cylindrical contact homology over integers, decomposed by free homotopy class, can change with the hypertight contact form.</p>
+                  <p class="research-labels">Preprint</p>
+                </div>
               </div>
             </article>
             <article class="research-card card-glow">
@@ -279,8 +302,10 @@
                 <a href="https://arxiv.org/abs/2511.01821" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2511.01821</a>
               </div>
               <div id="paper-2511-01821" hidden="hidden" class="paper-description">
-                <p class="research-teaser">In this joint project with Amanda Hirschi, we construct global Kuranishi charts for genus zero SFT curves and use them to construct a contact flow category.</p>
-                <p class="research-labels">Preprint · Submitted</p>
+                <div class="paper-description-content">
+                  <p class="research-teaser">In this joint project with Amanda Hirschi, we construct global Kuranishi charts for genus zero SFT curves and use them to construct a contact flow category.</p>
+                  <p class="research-labels">Preprint · Submitted</p>
+                </div>
               </div>
             </article>
             <article class="research-card card-glow">
@@ -290,8 +315,10 @@
                 <a href="https://www.youtube.com/watch?v=zx8ilKKs_mw" target="_blank" rel="noopener noreferrer" class="research-action-link">YouTube: Talk</a>
               </div>
               <div id="paper-2409-11603" hidden="hidden" class="paper-description">
-                <p class="research-teaser">This project develops new surgeries on Lagrangians based on fillings of Bohr Sommerfeld covers and as an application proves existence of exotic ( more than lifts of Vianna! ) monotone tori in projective spaces and some other toric symplectic manifolds.</p>
-                <p class="research-labels">Preprint · Submitted</p>
+                <div class="paper-description-content">
+                  <p class="research-teaser">This project develops new surgeries on Lagrangians based on fillings of Bohr Sommerfeld covers and as an application proves existence of exotic ( more than lifts of Vianna! ) monotone tori in projective spaces and some other toric symplectic manifolds.</p>
+                  <p class="research-labels">Preprint · Submitted</p>
+                </div>
               </div>
             </article>
             <article class="research-card card-glow">
@@ -301,8 +328,10 @@
                 <a href="https://arxiv.org/abs/2401.13024" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2401.13024</a>
               </div>
               <div id="paper-2401-13024" hidden="hidden" class="paper-description">
-                <p class="research-teaser">The third paper in the series with my collaborators K. Blakey, Y. Sun, and Chris Woodward proves a conjecture by Dimitroglou-Rizell and Golovko about disk potential of monotone Lagrangians and augmentation polynomial of their Bohr Sommerfeld covers. This project also has results on non-existence of exact fillings of certain Bohr Sommerfeld covers.</p>
-                <p class="research-labels">Preprint</p>
+                <div class="paper-description-content">
+                  <p class="research-teaser">The third paper in the series with my collaborators K. Blakey, Y. Sun, and Chris Woodward proves a conjecture by Dimitroglou-Rizell and Golovko about disk potential of monotone Lagrangians and augmentation polynomial of their Bohr Sommerfeld covers. This project also has results on non-existence of exact fillings of certain Bohr Sommerfeld covers.</p>
+                  <p class="research-labels">Preprint</p>
+                </div>
               </div>
             </article>
             <article class="research-card card-glow">
@@ -312,8 +341,10 @@
                 <a href="https://arxiv.org/abs/2401.13021" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2401.13021</a>
               </div>
               <div id="paper-2401-13021" hidden="hidden" class="paper-description">
-                <p class="research-teaser">The second paper in the series with my collaborators K. Blakey, Y. Sun, and Chris Woodward constructs the Legendrian contact homology ( aka Chekanov - Eliashberg dga).</p>
-                <p class="research-labels">Preprint</p>
+                <div class="paper-description-content">
+                  <p class="research-teaser">The second paper in the series with my collaborators K. Blakey, Y. Sun, and Chris Woodward constructs the Legendrian contact homology ( aka Chekanov - Eliashberg dga).</p>
+                  <p class="research-labels">Preprint</p>
+                </div>
               </div>
             </article>
             <article class="research-card card-glow">
@@ -325,8 +356,10 @@
                 <a href="https://www.youtube.com/watch?v=eUUo7K9TbVQ" target="_blank" rel="noopener noreferrer" class="research-action-link">YouTube: IAS/PU</a>
               </div>
               <div id="paper-2310-17821" hidden="hidden" class="paper-description">
-                <p class="research-teaser">The first paper in the series with my collaborators K. Blakey, Y. Sun, and Chris Woodward deals with the foundations of disk counting for Bohr Sommerfeld Legendrian covers.</p>
-                <p class="research-labels">Series · Submitted</p>
+                <div class="paper-description-content">
+                  <p class="research-teaser">The first paper in the series with my collaborators K. Blakey, Y. Sun, and Chris Woodward deals with the foundations of disk counting for Bohr Sommerfeld Legendrian covers.</p>
+                  <p class="research-labels">Series · Submitted</p>
+                </div>
               </div>
             </article>
             <article class="research-card card-glow">
@@ -336,8 +369,10 @@
                 <a href="https://arxiv.org/abs/2307.06934" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2307.06934</a>
               </div>
               <div id="paper-2307-06934" hidden="hidden" class="paper-description">
-                <p class="research-teaser">In this joint project with Amanda Hirschi and Luya Wang we prove existence of infinitely many Hamiltonian isotopy classes of monotone Lagrangian tori in projective spaces.</p>
-                <p class="research-labels">Journal article · Journal of Fixed Point Theory and Applications</p>
+                <div class="paper-description-content">
+                  <p class="research-teaser">In this joint project with Amanda Hirschi and Luya Wang we prove existence of infinitely many Hamiltonian isotopy classes of monotone Lagrangian tori in projective spaces.</p>
+                  <p class="research-labels">Journal article · Journal of Fixed Point Theory and Applications</p>
+                </div>
               </div>
             </article>
             <article class="research-card card-glow">
@@ -347,8 +382,10 @@
                 <a href="https://www.youtube.com/watch?v=EETjiFyODuM" target="_blank" rel="noopener noreferrer" class="research-action-link">YouTube: WHVSS</a>
               </div>
               <div id="paper-2301-08311" hidden="hidden" class="paper-description">
-                <p class="research-teaser">This paper develops tools for comparing disk potentials using SFT neckstretching and extends Pascaleff-Tonkonogs notion of higher mutations to non-toric Lagrangians.</p>
-                <p class="research-labels">Journal article · Advances in Mathematics · <a href="https://www.sciencedirect.com/science/article/pii/S0001870825003238" target="_blank" rel="noopener noreferrer" class="journal-link">Open access article</a></p>
+                <div class="paper-description-content">
+                  <p class="research-teaser">This paper develops tools for comparing disk potentials using SFT neckstretching and extends Pascaleff-Tonkonogs notion of higher mutations to non-toric Lagrangians.</p>
+                  <p class="research-labels">Journal article · Advances in Mathematics · <a href="https://www.sciencedirect.com/science/article/pii/S0001870825003238" target="_blank" rel="noopener noreferrer" class="journal-link">Open access article</a></p>
+                </div>
               </div>
             </article>
           </div>
