@@ -133,7 +133,7 @@
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 14px;
     }
-    #research .research-grid, .notes-grid { grid-template-columns: minmax(0, 1fr); }
+    .notes-grid { grid-template-columns: minmax(0, 1fr); }
     .research-card, .plain-section-box { padding: clamp(16px, 3vw, 24px); }
     .research-title { margin: 0; font-size: 1.25rem; }
     .research-labels, .research-teaser { color: var(--secondary); }
@@ -144,19 +144,45 @@
     .plain-text-block ul { margin: 0; padding-inline-start: 1.25em; }
     .plain-text-block li + li { margin-top: 5px; }
 
-    .paper-title {
-      padding: 2px 5px;
-      margin-inline-start: -5px;
-      border: 0;
-      border-radius: 5px;
-      background: transparent;
-      color: inherit;
-      text-align: left;
-      font: inherit;
-      cursor: pointer;
+    #research .research-grid {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 8px;
+      margin: 0;
+      padding-inline-start: 1.6rem;
+      list-style: none;
     }
-    .paper-collaborators { margin: 5px 0 0; color: var(--secondary); }
-    .paper-status { margin: 4px 0 0; color: var(--secondary); font-size: 0.9rem; }
+    #research .research-card {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 7fr) minmax(100px, 3fr);
+      padding: 0;
+      font-size: 0.9rem;
+      line-height: 1.4;
+    }
+    .paper-number {
+      position: absolute;
+      inset-block-start: 50%;
+      inset-inline-end: calc(100% + 0.45rem);
+      transform: translateY(-50%);
+      color: var(--secondary);
+      font-weight: bold;
+    }
+    .paper-main, .paper-details { padding: 9px clamp(8px, 1.5vw, 13px); }
+    .paper-details {
+      border-inline-start: 1px solid var(--edge);
+      overflow-wrap: anywhere;
+    }
+    #research .research-title { font-size: 1.05rem; }
+    #research .research-card-meta, .paper-details .keyword-tag { margin-top: 5px; }
+    #research .research-card-meta > *, .paper-details .keyword-tag { padding: 3px 8px; font-size: 0.84rem; }
+
+    .paper-title {
+      border-radius: 3px;
+      text-decoration: none;
+    }
+    .paper-toggle { min-height: 24px; color: inherit; cursor: pointer; }
+    .paper-collaborators { margin: 2px 0 0; color: var(--secondary); }
+    .paper-status { margin: 2px 0 0; color: var(--secondary); font-size: 0.84rem; }
     .paper-status strong { color: var(--text); }
     .paper-description {
       display: grid;
@@ -224,7 +250,7 @@
     <div class="page-background">
       <header class="floating-header">
         <div class="glass card-glow navigation-bar">
-          <a href="#about" class="brand-link"><span id="i5423">Soham Chanda</span></a>
+          <a href="#about" class="brand-link"><span id="i5423">SohAm ChanDA</span></a>
           <nav class="section-navigation">
             <a href="#about" class="nav-link gjs-t-link navigation-link">About Me</a>
             <a href="#research" id="iswaq" class="nav-link gjs-t-link navigation-link">Research</a>
@@ -279,127 +305,181 @@
               <p id="i329f" class="section-description"><br></p>
             </div>
           </div>
-          <div id="iluap" class="research-grid">
-            <article class="research-card card-glow">
-              <h3 class="research-title"><button type="button" class="paper-title" aria-controls="paper-2611-10108" aria-expanded="false">Appendix to Lagrangian tori in the 3d Quadric and mirror symmetry</button></h3>
-              <p class="paper-status"><strong>Preprint</strong></p>
-              <p class="paper-collaborators">With Joé Brendel and Andrea Piccirilli</p>
-              <div class="research-card-meta">
+          <ol id="iluap" class="research-grid" reversed role="list">
+            <li class="research-card card-glow">
+              <span class="paper-number" aria-hidden="true">9.</span>
+              <div class="paper-main">
+                <h3 class="research-title"><a class="paper-title" href="https://arxiv.org/abs/2611.10108" target="_blank" rel="noopener noreferrer">Appendix to Lagrangian tori in the 3d Quadric and mirror symmetry</a></h3>
+                <p class="paper-collaborators">With Joé Brendel and Andrea Piccirilli</p>
+                <div class="research-card-meta">
+                  <button type="button" class="paper-toggle keyword-tag" aria-controls="paper-2611-10108" aria-expanded="false">Details</button>
+                </div>
+                <div id="paper-2611-10108" inert class="paper-description">
+                  <div class="paper-description-content">
+                    <p class="research-teaser">In this appendix with Joé Brendel and Andrea Piccirilli, we construct the Chekanov Oakley–Usher torus using a double solid torus mutation and compute its disk potential using wall-crossing results.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="paper-details">
+                <p class="paper-status"><strong>Submitted</strong></p>
                 <a href="https://arxiv.org/abs/2611.10108" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2611.10108</a>
               </div>
-              <div id="paper-2611-10108" inert class="paper-description">
-                <div class="paper-description-content">
-                  <p class="research-teaser">In this appendix with Joé Brendel and Andrea Piccirilli, we construct the Chekanov Oakley–Usher torus using a double solid torus mutation and compute its disk potential using wall-crossing results.</p>
+            </li>
+            <li class="research-card card-glow">
+              <span class="paper-number" aria-hidden="true">8.</span>
+              <div class="paper-main">
+                <h3 class="research-title"><a class="paper-title" href="https://arxiv.org/abs/2610.11189" target="_blank" rel="noopener noreferrer">Classical cylindrical contact homology is not invariant over ℤ</a></h3>
+                <div class="research-card-meta">
+                  <button type="button" class="paper-toggle keyword-tag" aria-controls="paper-2610-11189" aria-expanded="false">Details</button>
+                </div>
+                <div id="paper-2610-11189" inert class="paper-description">
+                  <div class="paper-description-content">
+                    <p class="research-teaser">This paper shows that classical cylindrical contact homology over integers, decomposed by free homotopy class, can change with the hypertight contact form.</p>
+                  </div>
                 </div>
               </div>
-            </article>
-            <article class="research-card card-glow">
-              <h3 class="research-title"><button type="button" class="paper-title" aria-controls="paper-2610-11189" aria-expanded="false">Classical cylindrical contact homology is not invariant over ℤ</button></h3>
-              <p class="paper-status"><strong>Preprint</strong></p>
-              <div class="research-card-meta">
+              <div class="paper-details">
+                <p class="paper-status"><strong>Submitted</strong></p>
                 <a href="https://arxiv.org/abs/2610.11189" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2610.11189</a>
               </div>
-              <div id="paper-2610-11189" inert class="paper-description">
-                <div class="paper-description-content">
-                  <p class="research-teaser">This paper shows that classical cylindrical contact homology over integers, decomposed by free homotopy class, can change with the hypertight contact form.</p>
+            </li>
+            <li class="research-card card-glow">
+              <span class="paper-number" aria-hidden="true">7.</span>
+              <div class="paper-main">
+                <h3 class="research-title"><a class="paper-title" href="https://arxiv.org/abs/2511.01821" target="_blank" rel="noopener noreferrer">A contact homotopy type</a></h3>
+                <p class="paper-collaborators">With Amanda Hirschi</p>
+                <div class="research-card-meta">
+                  <button type="button" class="paper-toggle keyword-tag" aria-controls="paper-2511-01821" aria-expanded="false">Details</button>
+                </div>
+                <div id="paper-2511-01821" inert class="paper-description">
+                  <div class="paper-description-content">
+                    <p class="research-teaser">In this joint project with Amanda Hirschi, we construct global Kuranishi charts for genus zero SFT curves and use them to construct a contact flow category.</p>
+                  </div>
                 </div>
               </div>
-            </article>
-            <article class="research-card card-glow">
-              <h3 class="research-title"><button type="button" class="paper-title" aria-controls="paper-2511-01821" aria-expanded="false">A contact homotopy type</button></h3>
-              <p class="paper-status"><strong>Submitted</strong></p>
-              <p class="paper-collaborators">With Amanda Hirschi</p>
-              <div class="research-card-meta">
+              <div class="paper-details">
+                <p class="paper-status"><strong>Submitted</strong></p>
                 <a href="https://arxiv.org/abs/2511.01821" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2511.01821</a>
               </div>
-              <div id="paper-2511-01821" inert class="paper-description">
-                <div class="paper-description-content">
-                  <p class="research-teaser">In this joint project with Amanda Hirschi, we construct global Kuranishi charts for genus zero SFT curves and use them to construct a contact flow category.</p>
+            </li>
+            <li class="research-card card-glow">
+              <span class="paper-number" aria-hidden="true">6.</span>
+              <div class="paper-main">
+                <h3 class="research-title"><a class="paper-title" href="https://arxiv.org/abs/2409.11603" target="_blank" rel="noopener noreferrer">Bohr-Sommerfeld profile surgeries and Disk Potentials</a></h3>
+                <div class="research-card-meta">
+                  <button type="button" class="paper-toggle keyword-tag" aria-controls="paper-2409-11603" aria-expanded="false">Details</button>
+                  <a href="https://www.youtube.com/watch?v=zx8ilKKs_mw" target="_blank" rel="noopener noreferrer" class="research-action-link">YouTube: Talk</a>
+                </div>
+                <div id="paper-2409-11603" inert class="paper-description">
+                  <div class="paper-description-content">
+                    <p class="research-teaser">This project develops new surgeries on Lagrangians based on fillings of Bohr Sommerfeld covers and as an application proves existence of exotic ( more than lifts of Vianna! ) monotone tori in projective spaces and some other toric symplectic manifolds.</p>
+                  </div>
                 </div>
               </div>
-            </article>
-            <article class="research-card card-glow">
-              <h3 class="research-title"><button type="button" class="paper-title" aria-controls="paper-2409-11603" aria-expanded="false">Bohr-Sommerfeld profile surgeries and Disk Potentials</button></h3>
-              <p class="paper-status"><strong>Submitted</strong></p>
-              <div class="research-card-meta">
+              <div class="paper-details">
+                <p class="paper-status"><strong>Submitted</strong></p>
                 <a href="https://arxiv.org/abs/2409.11603" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2409.11603</a>
-                <a href="https://www.youtube.com/watch?v=zx8ilKKs_mw" target="_blank" rel="noopener noreferrer" class="research-action-link">YouTube: Talk</a>
               </div>
-              <div id="paper-2409-11603" inert class="paper-description">
-                <div class="paper-description-content">
-                  <p class="research-teaser">This project develops new surgeries on Lagrangians based on fillings of Bohr Sommerfeld covers and as an application proves existence of exotic ( more than lifts of Vianna! ) monotone tori in projective spaces and some other toric symplectic manifolds.</p>
+            </li>
+            <li class="research-card card-glow">
+              <span class="paper-number" aria-hidden="true">5.</span>
+              <div class="paper-main">
+                <h3 class="research-title"><a class="paper-title" href="https://arxiv.org/abs/2401.13024" target="_blank" rel="noopener noreferrer">Augmentation varieties and disk potentials III</a></h3>
+                <p class="paper-collaborators">With K. Blakey, Y. Sun, and Chris Woodward</p>
+                <div class="research-card-meta">
+                  <button type="button" class="paper-toggle keyword-tag" aria-controls="paper-2401-13024" aria-expanded="false">Details</button>
+                </div>
+                <div id="paper-2401-13024" inert class="paper-description">
+                  <div class="paper-description-content">
+                    <p class="research-teaser">The third paper in the series with my collaborators K. Blakey, Y. Sun, and Chris Woodward proves a conjecture by Dimitroglou-Rizell and Golovko about disk potential of monotone Lagrangians and augmentation polynomial of their Bohr Sommerfeld covers. This project also has results on non-existence of exact fillings of certain Bohr Sommerfeld covers.</p>
+                  </div>
                 </div>
               </div>
-            </article>
-            <article class="research-card card-glow">
-              <h3 class="research-title"><button type="button" class="paper-title" aria-controls="paper-2401-13024" aria-expanded="false">Augmentation varieties and disk potentials III</button></h3>
-              <p class="paper-status"><strong>Preprint</strong></p>
-              <p class="paper-collaborators">With K. Blakey, Y. Sun, and Chris Woodward</p>
-              <div class="research-card-meta">
+              <div class="paper-details">
+                <p class="paper-status"><strong>Preprint</strong></p>
                 <a href="https://arxiv.org/abs/2401.13024" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2401.13024</a>
               </div>
-              <div id="paper-2401-13024" inert class="paper-description">
-                <div class="paper-description-content">
-                  <p class="research-teaser">The third paper in the series with my collaborators K. Blakey, Y. Sun, and Chris Woodward proves a conjecture by Dimitroglou-Rizell and Golovko about disk potential of monotone Lagrangians and augmentation polynomial of their Bohr Sommerfeld covers. This project also has results on non-existence of exact fillings of certain Bohr Sommerfeld covers.</p>
+            </li>
+            <li class="research-card card-glow">
+              <span class="paper-number" aria-hidden="true">4.</span>
+              <div class="paper-main">
+                <h3 class="research-title"><a class="paper-title" href="https://arxiv.org/abs/2401.13021" target="_blank" rel="noopener noreferrer">Augmentation varieties and disk potentials II</a></h3>
+                <p class="paper-collaborators">With K. Blakey, Y. Sun, and Chris Woodward</p>
+                <div class="research-card-meta">
+                  <button type="button" class="paper-toggle keyword-tag" aria-controls="paper-2401-13021" aria-expanded="false">Details</button>
+                </div>
+                <div id="paper-2401-13021" inert class="paper-description">
+                  <div class="paper-description-content">
+                    <p class="research-teaser">The second paper in the series with my collaborators K. Blakey, Y. Sun, and Chris Woodward constructs the Legendrian contact homology ( aka Chekanov - Eliashberg dga).</p>
+                  </div>
                 </div>
               </div>
-            </article>
-            <article class="research-card card-glow">
-              <h3 class="research-title"><button type="button" class="paper-title" aria-controls="paper-2401-13021" aria-expanded="false">Augmentation varieties and disk potentials II</button></h3>
-              <p class="paper-status"><strong>Preprint</strong></p>
-              <p class="paper-collaborators">With K. Blakey, Y. Sun, and Chris Woodward</p>
-              <div class="research-card-meta">
+              <div class="paper-details">
+                <p class="paper-status"><strong>Preprint</strong></p>
                 <a href="https://arxiv.org/abs/2401.13021" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2401.13021</a>
               </div>
-              <div id="paper-2401-13021" inert class="paper-description">
-                <div class="paper-description-content">
-                  <p class="research-teaser">The second paper in the series with my collaborators K. Blakey, Y. Sun, and Chris Woodward constructs the Legendrian contact homology ( aka Chekanov - Eliashberg dga).</p>
+            </li>
+            <li class="research-card card-glow">
+              <span class="paper-number" aria-hidden="true">3.</span>
+              <div class="paper-main">
+                <h3 class="research-title"><a class="paper-title" href="https://arxiv.org/abs/2310.17821" target="_blank" rel="noopener noreferrer">Augmentation varieties and disk potentials I</a></h3>
+                <p class="paper-collaborators">With K. Blakey, Y. Sun, and Chris Woodward</p>
+                <div class="research-card-meta">
+                  <button type="button" class="paper-toggle keyword-tag" aria-controls="paper-2310-17821" aria-expanded="false">Details</button>
+                  <a href="https://www.youtube.com/watch?v=-8SM4vfx97Y" target="_blank" rel="noopener noreferrer" class="research-action-link">YouTube: Zoominar</a>
+                  <a href="https://www.youtube.com/watch?v=eUUo7K9TbVQ" target="_blank" rel="noopener noreferrer" class="research-action-link">YouTube: IAS/PU</a>
+                </div>
+                <div id="paper-2310-17821" inert class="paper-description">
+                  <div class="paper-description-content">
+                    <p class="research-teaser">The first paper in the series with my collaborators K. Blakey, Y. Sun, and Chris Woodward deals with the foundations of disk counting for Bohr Sommerfeld Legendrian covers.</p>
+                  </div>
                 </div>
               </div>
-            </article>
-            <article class="research-card card-glow">
-              <h3 class="research-title"><button type="button" class="paper-title" aria-controls="paper-2310-17821" aria-expanded="false">Augmentation varieties and disk potentials I</button></h3>
-              <p class="paper-status"><strong>Submitted</strong></p>
-              <p class="paper-collaborators">With K. Blakey, Y. Sun, and Chris Woodward</p>
-              <div class="research-card-meta">
+              <div class="paper-details">
+                <p class="paper-status"><strong>Submitted</strong></p>
                 <a href="https://arxiv.org/abs/2310.17821" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2310.17821</a>
-                <a href="https://www.youtube.com/watch?v=-8SM4vfx97Y" target="_blank" rel="noopener noreferrer" class="research-action-link">YouTube: Zoominar</a>
-                <a href="https://www.youtube.com/watch?v=eUUo7K9TbVQ" target="_blank" rel="noopener noreferrer" class="research-action-link">YouTube: IAS/PU</a>
               </div>
-              <div id="paper-2310-17821" inert class="paper-description">
-                <div class="paper-description-content">
-                  <p class="research-teaser">The first paper in the series with my collaborators K. Blakey, Y. Sun, and Chris Woodward deals with the foundations of disk counting for Bohr Sommerfeld Legendrian covers.</p>
+            </li>
+            <li class="research-card card-glow">
+              <span class="paper-number" aria-hidden="true">2.</span>
+              <div class="paper-main">
+                <h3 class="research-title"><a class="paper-title" href="https://arxiv.org/abs/2307.06934" target="_blank" rel="noopener noreferrer">Infinitely many monotone Lagrangian tori in higher projective spaces</a></h3>
+                <p class="paper-collaborators">With Amanda Hirschi and Luya Wang</p>
+                <div class="research-card-meta">
+                  <button type="button" class="paper-toggle keyword-tag" aria-controls="paper-2307-06934" aria-expanded="false">Details</button>
+                </div>
+                <div id="paper-2307-06934" inert class="paper-description">
+                  <div class="paper-description-content">
+                    <p class="research-teaser">In this joint project with Amanda Hirschi and Luya Wang we prove existence of infinitely many Hamiltonian isotopy classes of monotone Lagrangian tori in projective spaces.</p>
+                  </div>
                 </div>
               </div>
-            </article>
-            <article class="research-card card-glow">
-              <h3 class="research-title"><button type="button" class="paper-title" aria-controls="paper-2307-06934" aria-expanded="false">Infinitely many monotone Lagrangian tori in higher projective spaces</button></h3>
-              <p class="paper-status"><strong>Published</strong> · Journal of Fixed Point Theory and Applications</p>
-              <p class="paper-collaborators">With Amanda Hirschi and Luya Wang</p>
-              <div class="research-card-meta">
+              <div class="paper-details">
+                <p class="paper-status"><strong>Published</strong> · Journal of Fixed Point Theory and Applications</p>
                 <a href="https://arxiv.org/abs/2307.06934" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2307.06934</a>
               </div>
-              <div id="paper-2307-06934" inert class="paper-description">
-                <div class="paper-description-content">
-                  <p class="research-teaser">In this joint project with Amanda Hirschi and Luya Wang we prove existence of infinitely many Hamiltonian isotopy classes of monotone Lagrangian tori in projective spaces.</p>
+            </li>
+            <li class="research-card card-glow">
+              <span class="paper-number" aria-hidden="true">1.</span>
+              <div class="paper-main">
+                <h3 class="research-title"><a class="paper-title" href="https://arxiv.org/abs/2301.08311" target="_blank" rel="noopener noreferrer">Floer Cohomology and Higher Mutations</a></h3>
+                <div class="research-card-meta">
+                  <button type="button" class="paper-toggle keyword-tag" aria-controls="paper-2301-08311" aria-expanded="false">Details</button>
+                  <a href="https://www.youtube.com/watch?v=EETjiFyODuM" target="_blank" rel="noopener noreferrer" class="research-action-link">YouTube: WHVSS</a>
+                </div>
+                <div id="paper-2301-08311" inert class="paper-description">
+                  <div class="paper-description-content">
+                    <p class="research-teaser">This paper develops tools for comparing disk potentials using SFT neckstretching and extends Pascaleff-Tonkonogs notion of higher mutations to non-toric Lagrangians.</p>
+                    <p class="research-labels"><a href="https://www.sciencedirect.com/science/article/pii/S0001870825003238" target="_blank" rel="noopener noreferrer" class="journal-link">Open access article</a></p>
+                  </div>
                 </div>
               </div>
-            </article>
-            <article class="research-card card-glow">
-              <h3 class="research-title"><button type="button" class="paper-title" aria-controls="paper-2301-08311" aria-expanded="false">Floer Cohomology and Higher Mutations</button></h3>
-              <p class="paper-status"><strong>Published</strong> · Advances in Mathematics</p>
-              <div class="research-card-meta">
+              <div class="paper-details">
+                <p class="paper-status"><strong>Published</strong> · Advances in Mathematics</p>
                 <a href="https://arxiv.org/abs/2301.08311" target="_blank" rel="noopener noreferrer" class="keyword-tag">arXiv: 2301.08311</a>
-                <a href="https://www.youtube.com/watch?v=EETjiFyODuM" target="_blank" rel="noopener noreferrer" class="research-action-link">YouTube: WHVSS</a>
               </div>
-              <div id="paper-2301-08311" inert class="paper-description">
-                <div class="paper-description-content">
-                  <p class="research-teaser">This paper develops tools for comparing disk potentials using SFT neckstretching and extends Pascaleff-Tonkonogs notion of higher mutations to non-toric Lagrangians.</p>
-                  <p class="research-labels"><a href="https://www.sciencedirect.com/science/article/pii/S0001870825003238" target="_blank" rel="noopener noreferrer" class="journal-link">Open access article</a></p>
-                </div>
-              </div>
-            </article>
-          </div>
+            </li>
+          </ol>
         </section>
         <section id="notes" class="section-anchor notes-section">
           <div class="section-header">
@@ -591,7 +671,7 @@
     <script id="izijo4">
     const researchHover = window.matchMedia('(width > 720px) and (hover: hover) and (pointer: fine)');
 
-    document.querySelectorAll('#research .paper-title').forEach((button) => {
+    document.querySelectorAll('#research .paper-toggle').forEach((button) => {
       const card = button.closest('.research-card');
       const description = document.getElementById(button.getAttribute('aria-controls'));
       let pinned = false;
